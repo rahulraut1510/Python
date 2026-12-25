@@ -5,8 +5,11 @@ def countofDigits(listNo):
     for i in range(len(listNo)):
         sum = sum + int(listNo[i])
     return sum
-    
-if __name__ == "__main__":
+
+def main():
     numbers = list(input("Enter the numbers to be counted : "))
     numberCount = countofDigits(numbers)
     print("Count of entered no is : ", numberCount)
+
+if __name__ == "__main__":
+   main()

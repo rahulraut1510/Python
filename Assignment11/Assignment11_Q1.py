@@ -7,7 +7,7 @@ def primeNumber(no):
             count = count + 1 
     return count
 
-if __name__ == "__main__":
+def main():
     primeNo = int(input("Enter the Positive no: "))
     if(primeNo > 1):
         isPrime = primeNumber(primeNo)
@@ -17,3 +17,6 @@ if __name__ == "__main__":
             print(primeNo ," is Prime Number.")    
     else:
         print("Enter the Number Greater than 1")
+
+if __name__ == "__main__":
+    main()

@@ -7,8 +7,10 @@ def reverseNumber(nos):
         listNos = listNos + nos[i]
     return listNos
 
-
-if __name__ == "__main__":
+def main():
     numList = list(input("Enter th no: "))
     reversed = reverseNumber(numList)
     print("Reversed nos are : ",reversed)
+
+if __name__ == "__main__":
+    main()

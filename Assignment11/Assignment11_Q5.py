@@ -9,11 +9,13 @@ def palindrome(nos):
     if (nos == listNos):
         return True
 
-
-if __name__ == "__main__":
+def main():
     numList = input("Enter the no: ")
     isPalindrome = palindrome(numList)
     if (isPalindrome == True):
         print("Number is Palindrome ")
     else:
         print("Number is not Palindrome")    
+
+if __name__ == "__main__":
+    main()
